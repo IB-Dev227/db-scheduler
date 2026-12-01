@@ -66,7 +66,7 @@
     <dependency-plugin.failOnWarning>true</dependency-plugin.failOnWarning>
 
     <!-- Dependency versions -->
-    <slf4j.version>1.7.36</slf4j.version>
+    <slf4j.version>2.0.20</slf4j.version>
     <logback.version>1.2.13</logback.version>
     <spring-boot-3.version>3.5.16</spring-boot-3.version>
     <spring-boot-4.version>4.1.2</spring-boot-4.version>
